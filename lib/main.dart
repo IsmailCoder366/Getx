@@ -6,6 +6,7 @@ import 'package:getx/localization/lan.dart';
 import 'package:getx/navigation/screen1.dart';
 import 'package:getx/resonsiveness/responsive.dart';
 import 'package:getx/state_management/ui/counterexample.dart';
+import 'package:getx/state_management/ui/slider_exampler.dart';
 
 import 'localization/languages.dart';
 import 'navigation/screen2.dart';
@@ -21,12 +22,14 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
+
+
     return GetMaterialApp(
       title: 'Flutter Demo',
       translations: Languages(),
       locale: Locale('en', 'PK'),
       getPages: [
-        GetPage(name: '/', page: ()=> Counterexample()),
+        GetPage(name: '/', page: ()=> SliderExampler()),
         GetPage(name: '/screen_2', page: ()=> Screen2()),
         GetPage(name: '/screen_3', page: ()=> Screen3()),
 
